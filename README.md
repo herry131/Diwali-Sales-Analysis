@@ -1,7 +1,7 @@
 # Diwali Sales Analysis
 
 ## Project Overview
-This project focuses on analyzing Diwali sales data to understand customer purchasing behaviour and identify sales trends. The analysis helps discover customer preferences based on gender, age, marital status, occupation, state, and product category.
+This project focuses on analyzing diwali sales data to understand customer purchasing behaviour and identify sales trends. The analysis helps discover customer preferences based on gender, age, marital status, occupation, state, and product category.
 
 ## Project Objectives
 - Understand customer purchasing behaviour.
