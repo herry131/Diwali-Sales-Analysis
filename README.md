@@ -23,7 +23,7 @@ This project focuses on analyzing Diwali sales data to understand customer purch
 - Converted Amount into integer format.
 - Prepared data for Exploratory Data Analysis.
 
-## Exploratory Data Analysis (EDA)
+## Exploratory Data Analysis
 The project includes analysis of:
 
 1. Gender-wise sales analysis
@@ -41,10 +41,6 @@ The project includes analysis of:
 - Married women showed higher purchase amounts.
 - IT, Healthcare, and Aviation were important customer occupation groups.
 - Food, Clothing, and Electronics were among the leading product categories.
-
-## Project Files
-- Diwali Sales Analysis.ipynb
-- Diwali Sales Analysis Dataset.csv
 
 ## Conclusion
 This project provides insights into customer purchasing behaviour and sales patterns during Diwali. The findings can help businesses understand customer preferences and make better marketing decisions.
